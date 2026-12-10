@@ -9,10 +9,10 @@
 <link href="https://ladderops.tech/docs/developer/api/" rel="canonical"/>
 <link href="../../guide/reports/" rel="prev"/>
 <link href="../../assets/images/favicon.png" rel="icon"/>
-<meta content="mkdocs-1.6.1, mkdocs-material-9.7.7" name="generator"/>
+<meta content="mkdocs-1.6.1, mkdocs-material-9.8.2" name="generator"/>
 <title>API reference - LadderOps Documentation</title>
-<link href="../../assets/stylesheets/main.ec1eaa64.min.css" rel="stylesheet"/>
-<link href="../../assets/stylesheets/palette.ab4e12ef.min.css" rel="stylesheet"/>
+<link href="../../assets/stylesheets/main.57a0d79d.min.css" rel="stylesheet"/>
+<link href="../../assets/stylesheets/palette.fb2fffe2.min.css" rel="stylesheet"/>
 <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
 </head>
 <body data-md-color-accent="red" data-md-color-primary="red" data-md-color-scheme="default" dir="ltr">
@@ -147,7 +147,7 @@
 <span class="md-ellipsis">
     
   
-    Your first week
+    Your first week in LadderOps
   
 
     
@@ -171,7 +171,7 @@
 <span class="md-ellipsis">
     
   
-    Getting help
+    Telling us something is wrong
   
 
     
@@ -221,7 +221,7 @@
 <span class="md-ellipsis">
     
   
-    Sending reports to NERIS
+    Sending your reports to NERIS
   
 
     
@@ -233,7 +233,7 @@
 <span class="md-ellipsis">
     
   
-    Mutual and automatic aid
+    Recording mutual and automatic aid
   
 
     
@@ -419,7 +419,7 @@
 <span class="md-ellipsis">
     
   
-    Reports
+    Reports and looking back
   
 
     
@@ -484,8 +484,13 @@
 <div class="md-content" data-md-component="content">
 <article class="md-content__inner md-typeset">
 <h1 id="api-reference">API reference<a class="headerlink" href="#api-reference" title="Permanent link">¶</a></h1>
-<p>Every endpoint LadderOps serves, generated from the running application and
-checked against it by CI, so this cannot drift from what we are shipping.</p>
+<p>The endpoints a department or an integrator works with: incidents, apparatus,
+personnel, NERIS reporting and the modules. Generated from the running
+application and checked against it by CI, so what you read here is what we are
+running.</p>
+<p>Platform administration is not listed. Tenant provisioning, authorization
+policy and the rest of the management plane are part of the same API but are
+not part of what anyone integrates against, so they would be noise here.</p>
 <p>Authentication is a bearer token. Paths carry no version prefix.</p>
 <p><iframe class="swagger-ui-iframe" frameborder="0" id="8dfc85d5" onload="this.style.display = 'block'; this.style.overflow = 'hidden'; this.style.width = '100%';" src="swagger-8dfc85d5.html" style="display:none;" width="100%"></iframe></p>
 </article>
@@ -515,8 +520,8 @@ checked against it by CI, so this cannot drift from what we are shipping.</p>
 <div class="md-dialog" data-md-component="dialog">
 <div class="md-dialog__inner md-typeset"></div>
 </div>
-<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.sections", "navigation.top", "content.code.copy", "search.highlight"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
-<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.sections", "navigation.top", "content.code.copy", "search.highlight"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
 <script>document$.subscribe(() => {
             window.update_swagger_ui_iframe_height = function (id) {
                 var iFrameID = document.getElementById(id);
